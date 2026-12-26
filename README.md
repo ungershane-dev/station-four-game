@@ -6,6 +6,16 @@ A first-person winter horror game that runs in your browser.
 
 You are the winter caretaker of an old fire tower. Relief arrives after seven nights.
 
+![The title screen: a lit fire tower above a snowbound forest at dusk](docs/title.jpg)
+
+| | |
+|---|---|
+| ![Inside the cabin, with the station computer, stove and windows](docs/cabin.jpg) | ![The fire tower seen from the snow below](docs/tower.jpg) |
+
+## My role
+
+I came up with the game and directed how it was built: the fire tower setting, the trail-camera anomalies, the trade-off between watching and listening, the storms, and the winter look. I playtested it, decided what to change or cut, and published it. The code was written by Claude Code, an AI coding tool, working from my direction and feedback.
+
 ## How it plays
 
 - **By day:** cut wood, eat, and check the trail cameras. Near cameras send pictures to the station computer; far ones you walk to. Flag anything that differs from the reference photograph.
@@ -68,4 +78,3 @@ The live site is hosted on Vercel and linked to this repository. Push to `main` 
 - Fire, wind, wolf and snow footstep recordings: CC0 or public domain, listed in [assets/sounds/CREDITS.md](assets/sounds/CREDITS.md).
 - Other sound effects and the music are generated in code.
 - Radio voices were made with the macOS `say` command (`node tools/make-voices.mjs`).
-- Built with help from Claude Code.
